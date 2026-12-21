@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-dm: "DM Sans", sans-serif;
+  --font-manrope: "Manrope", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 360px; background: #f6f8f6; }
+body {
+  margin: 0;
+  background: #f6f8f6;
+  color: #16211d;
+  font-family: var(--font-dm);
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+::selection { color: #124e3b; background: #d8eee3; }
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-rise { animation: rise-in .38s ease-out both; }
+.animate-delay-1 { animation-delay: .05s; }
+.animate-delay-2 { animation-delay: .1s; }
+.animate-delay-3 { animation-delay: .15s; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { border-radius: 6px; background: #d7dfd9; }
+::-webkit-scrollbar-track { background: transparent; }
